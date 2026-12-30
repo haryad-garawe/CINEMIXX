@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "titles": [
+    {
+      "id": "t0001",
+      "mediaType": "movie",
+      "titles": {
+        "en": "Example Title",
+        "ku_sorani": "نموونە",
+        "ku_kurmanji": "Nimûne",
+        "original": "Example Title"
+      },
+      "year": 2023,
+      "genres": ["drama"],
+      "description": {
+        "en": "Short synopsis in English.",
+        "ku_sorani": "کورتەیەک بە کوردی."
+      },
+      "cast": [
+        { "name": "Actor Name", "role": "Character Name" }
+      ],
+      "crew": [
+        { "name": "Director Name", "job": "director" }
+      ],
+      "poster": {
+        "type": "user_submitted",
+        "ref": "assets/posters/t0001.jpg",
+        "credit": "Submitted by community"
+      },
+      "backdrop": {
+        "type": "none",
+        "ref": null
+      },
+      "source": {
+        "origin": "manual_entry",
+        "contributedBy": "admin",
+        "externalLinks": [],
+        "verified": false
+      },
+      "dateAdded": "2026-12-30",
+      "lastEdited": "2026-12-30"
+    }
+  ]
+}
