@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CINEMIX</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="brand">CINE<span>MIX</span></div>
+    <div class="header-controls">
+      <input id="search-input" type="search" placeholder="Search titles…" autocomplete="off">
+      <select id="lang-select" aria-label="Language">
+        <option value="en">English</option>
+        <option value="ku_sorani">کوردی (سۆرانی)</option>
+        <option value="ku_kurmanji">Kurdî (Kurmancî)</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section id="featured" class="featured" hidden>
+      <div class="featured-poster">
+        <img id="featured-img" alt="">
+      </div>
+      <div class="featured-info">
+        <p class="featured-label">Featured</p>
+        <h1 id="featured-title"></h1>
+        <p id="featured-meta" class="meta"></p>
+        <p id="featured-desc" class="desc"></p>
+      </div>
+    </section>
+
+    <section class="catalogue-section">
+      <h2>Catalogue</h2>
+      <div id="empty-state" class="empty-state" hidden>
+        <p>No titles found.</p>
+      </div>
+      <div id="catalogue-grid" class="catalogue-grid"></div>
+    </section>
+  </main>
+
+  <div id="detail-modal" class="modal" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button id="modal-close" class="modal-close" aria-label="Close">&times;</button>
+      <div class="modal-poster">
+        <img id="modal-img" alt="">
+      </div>
+      <div class="modal-body">
+        <h2 id="modal-title"></h2>
+        <p id="modal-meta" class="meta"></p>
+        <p id="modal-desc" class="desc"></p>
+        <div id="modal-cast" class="modal-cast"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>CINEMIX — community-curated, Kurdish-first. No streaming or subtitle files are hosted here.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
